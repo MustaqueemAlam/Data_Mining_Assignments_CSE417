@@ -1,0 +1,5 @@
+Scenario,Direct Promo Delta,Spillover Lift,Total Sales,Net Change,Change (%)
+Baseline (No Discount),0.0,0.0,5111310.0,0.0,0.0
+Step 9: 5% Discount on 4-Item Combo (P4),-39.36,391.25,5111661.89,351.89,0.0069
+Step 10: 5% Discount on Dish a (Water 500ml),-180.2,97770.5,5208900.3,97590.3,1.9093
+"Step 11: 5% Discount on Top 3 Dishes (a, b, c)",-971.33,133212.75,5243551.42,132241.42,2.5872

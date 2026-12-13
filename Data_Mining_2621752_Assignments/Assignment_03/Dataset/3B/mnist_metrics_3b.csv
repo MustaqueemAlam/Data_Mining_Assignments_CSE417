@@ -1,0 +1,6 @@
+Category,Metric,Value
+Internal,Davies-Bouldin Index (lower is better),2.870985
+Internal,Dunn Index (higher is better) [stratified n=4000],0.200517
+External,Purity (higher is better),0.58935
+External,Rand Index (higher is better),0.886283
+External,Adjusted Rand Index (reference),0.390491

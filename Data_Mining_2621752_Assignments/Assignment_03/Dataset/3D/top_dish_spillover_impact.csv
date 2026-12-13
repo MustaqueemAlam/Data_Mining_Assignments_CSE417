@@ -1,0 +1,107 @@
+Companion Dish,p(dish | a),Avg Rev When Ordered w/ a,5% Lift Extra Revenue
+BBQ Chicken  Pizza,0.0943,696.46,6094.0
+Teriyaki Chicken,0.0415,1343.25,5171.5
+Chicken Supreme Pizza,0.07,663.42,4312.25
+Moroccan Chicken,0.0318,1270.76,3748.75
+Latte,0.0857,464.21,3690.5
+Cappuccino,0.0916,398.59,3388.0
+Pasta Basta,0.0609,484.25,2736.0
+Pepsi,0.1584,171.77,2525.0
+Chicken Cheese Balls,0.1088,243.89,2463.25
+Thai Soup,0.0377,700.86,2453.0
+Cream of Mushroom,0.0673,391.44,2446.5
+Thai Fried Rice,0.0528,490.51,2403.5
+Chicken Butterfly,0.0145,1738.52,2347.0
+Thai Chow Mein (Pad Thai),0.0577,426.07,2279.5
+Mongolian Beef,0.0156,1548.62,2245.5
+Chicken Cashew Nut Salad,0.0614,351.05,2001.0
+French Fries,0.1067,191.52,1896.0
+Four Seasons Pizza,0.0323,603.75,1811.25
+Mountain Dew,0.1008,191.44,1790.0
+Single Chicken Burger,0.0253,744.04,1748.5
+Double Chicken Burger,0.0054,3258.5,1629.25
+Chicken Wings,0.0609,273.19,1543.5
+Potato Wedges,0.0905,172.86,1452.0
+Seafood Clear,0.0232,633.72,1362.5
+Beef Steak (300+ gms),0.0032,4375.0,1312.5
+Grilled Dory,0.0167,798.39,1237.5
+Smoked Chicken Sandwich,0.0517,250.42,1202.0
+Penne Alfredo,0.0296,412.73,1135.0
+Club Sandwich,0.0329,344.92,1052.0
+Cheesy Sausage Pizza,0.0221,505.85,1037.0
+Brownie with Ice Cream,0.0248,450.65,1036.5
+Seven up,0.0663,165.04,1015.0
+Cheese Balls,0.076,142.98,1008.0
+Americano,0.0431,243.5,974.0
+Fried Chicken with fries,0.0356,287.27,948.0
+Beef Pepperoni Pizza,0.0167,604.52,937.0
+Sauteed Garlic Mushroom,0.0275,363.73,927.5
+Garlic Chicken Pizza,0.0145,681.85,920.5
+Classic Margherita Pizza,0.0145,661.85,893.5
+Fish & Chips,0.021,440.0,858.0
+Caffe Mocha,0.0183,489.41,832.0
+Fried Calamari,0.0183,474.12,806.0
+Chocolate Shake,0.0156,527.59,765.0
+Prawn Tempura,0.0248,308.91,710.5
+Honey-Ginger Chicken,0.0151,505.18,707.25
+Fettuccine Alfredo,0.0199,378.65,700.5
+Fudge Brownie,0.0312,236.55,686.0
+Lime Soda,0.0162,444.0,666.0
+Pizza Seafood Marinara,0.0092,731.76,622.0
+Pizza Fun-Guy (Funghi),0.0119,560.91,617.0
+Oreo Vanilla Shake,0.0145,428.15,578.0
+Mirinda,0.0593,98.18,540.0
+Hawaiian BBQ Chicken Pizza,0.0113,482.14,506.25
+Tom Yum Soup,0.0162,314.33,471.5
+Spaghetti Bolognese,0.0145,344.44,465.0
+Virgin Mojito/Nojito,0.0059,800.0,440.0
+Spaghetti Aglio e Olio,0.0151,310.0,434.0
+Stir-fried Chicken Basil,0.0075,580.0,406.0
+Double Beef Burger,0.0075,492.14,344.5
+Blueberry Cheese Cake,0.0092,376.47,320.0
+Mango Shake,0.0129,260.83,313.0
+Meat Lovers,0.0043,772.5,309.0
+Single Beef Burger,0.0092,356.47,303.0
+Fettuccine Creme Lime,0.0092,341.18,290.0
+Tandoori Chicken Pizza,0.0065,480.0,288.0
+Vegetarian's Delight,0.0086,358.12,286.5
+Seafood Marinara,0.0065,437.5,262.5
+Seafood Salad,0.0081,332.67,249.5
+Goa Lemon,0.0054,469.0,234.5
+Espresso,0.0162,149.33,224.0
+Hot Chocolate,0.0081,290.0,217.5
+Naga Beef Pizza,0.0038,586.43,205.25
+Flavored Latte,0.0075,265.71,186.0
+Classic BBQ,0.0032,618.33,185.5
+Chicken Pasta Salad,0.0054,368.0,184.0
+Strawberry Shake,0.0065,279.17,167.5
+Twinings Green Tea & Mint,0.0059,295.45,162.5
+Green Tea & Mint,0.0027,588.0,147.0
+Apple Soda,0.0075,205.71,144.0
+Wild Berry,0.0054,286.0,143.0
+Stir-fired Beef Basil,0.0038,335.0,117.25
+Cream of Chicken,0.0065,195.0,117.0
+Hot & Sour,0.0054,200.0,100.0
+Doppio,0.0059,172.73,95.0
+Earl Grey,0.0065,153.33,92.0
+Cheese Sandwich,0.0054,176.0,88.0
+Munchie Brownie,0.0059,150.0,82.5
+Prawn-Lime Pizza,0.0016,533.33,80.0
+Corn & Cheese Pizza,0.0016,533.33,80.0
+Crispy Chicken Burger,0.0027,309.0,77.25
+Chicken & Chips,0.0027,300.0,75.0
+Chicken Caesar Salad,0.0022,350.0,70.0
+Blueberry Cheesecake Shake,0.0022,300.0,60.0
+Mango Cheese Cake,0.0022,290.0,58.0
+Rice,0.0027,204.0,51.0
+Greek Salad,0.0022,232.5,46.5
+Ceylon Supreme,0.0016,300.0,45.0
+Macchiato,0.0011,430.0,43.0
+Chocolate Chips Cookie,0.0043,100.0,40.0
+Poached Egg,0.0032,133.33,40.0
+Ginger & Lime,0.0027,150.0,37.5
+Twinings English Breakfast Tea,0.0016,240.0,36.0
+Peanut Butter Cookie,0.0032,108.33,32.5
+Camomile Honey,0.0016,180.0,27.0
+English Breakfast Tea,0.0016,106.67,16.0
+Twinings Earl Grey,0.0011,120.0,12.0

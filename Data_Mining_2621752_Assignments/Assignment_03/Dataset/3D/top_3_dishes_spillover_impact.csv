@@ -1,0 +1,105 @@
+Companion Dish,p(dish | a or b or c),"Avg Rev When Ordered w/ {a,b,c}",5% Lift Extra Revenue
+BBQ Chicken  Pizza,0.0915,623.02,8815.75
+Teriyaki Chicken,0.0404,1084.72,6779.5
+Chicken Supreme Pizza,0.0666,610.75,6290.75
+Moroccan Chicken,0.033,1109.46,5658.25
+Pasta Basta,0.0643,504.92,5024.0
+Latte,0.0653,418.32,4225.0
+Cappuccino,0.0718,377.39,4189.0
+Thai Fried Rice,0.0511,520.82,4114.5
+Chicken Cheese Balls,0.1073,228.52,3793.5
+Thai Soup,0.0369,561.58,3201.0
+Thai Chow Mein (Pad Thai),0.0508,402.87,3162.5
+Cream of Mushroom,0.054,368.44,3076.5
+Four Seasons Pizza,0.0307,631.42,2999.25
+Chicken Cashew Nut Salad,0.0478,389.93,2885.5
+French Fries,0.1025,176.03,2790.0
+Single Chicken Burger,0.0291,605.17,2723.25
+Mongolian Beef,0.0139,1189.53,2557.5
+Chicken Butterfly,0.011,1487.65,2529.0
+Fettuccine Alfredo,0.0175,922.41,2490.5
+Chicken Wings,0.0627,254.33,2467.0
+Smoked Chicken Sandwich,0.0491,293.68,2232.0
+Potato Wedges,0.0799,173.93,2148.0
+Double Chicken Burger,0.0068,1936.43,2033.25
+Cheesy Sausage Pizza,0.0265,473.48,1941.25
+Beef Steak (300+ gms),0.0036,2954.55,1625.0
+Cheese Balls,0.0731,143.36,1620.0
+Penne Alfredo,0.0259,403.12,1612.5
+Seafood Clear,0.0155,640.62,1537.5
+Beef Pepperoni Pizza,0.0178,543.18,1493.75
+Brownie with Ice Cream,0.0207,433.91,1388.5
+Club Sandwich,0.0275,323.53,1375.0
+Classic Margherita Pizza,0.0145,610.89,1374.5
+Fried Chicken with fries,0.031,274.38,1317.0
+Seven up,0.0643,131.66,1310.0
+Grilled Dory,0.011,767.65,1305.0
+Sauteed Garlic Mushroom,0.023,361.27,1282.5
+Chocolate Shake,0.0149,541.3,1245.0
+Americano,0.0314,251.86,1221.5
+Garlic Chicken Pizza,0.0126,595.9,1162.0
+Pizza Fun-Guy (Funghi),0.0136,521.19,1094.5
+Caffe Mocha,0.0149,456.52,1050.0
+Fried Calamari,0.0158,423.88,1038.5
+Prawn Tempura,0.0194,319.0,957.0
+Honey-Ginger Chicken,0.0126,485.38,946.5
+Fish & Chips,0.0139,440.0,946.0
+Spaghetti Aglio e Olio,0.0145,410.67,924.0
+Mirinda,0.0689,86.62,922.5
+Pizza Seafood Marinara,0.0078,752.5,903.0
+Stir-fried Chicken Basil,0.0094,572.76,830.5
+Fudge Brownie,0.0262,203.33,823.5
+Hawaiian BBQ Chicken Pizza,0.01,517.74,802.5
+Lime Soda,0.0139,368.37,792.0
+Spaghetti Bolognese,0.0142,331.14,728.5
+Oreo Vanilla Shake,0.0116,382.78,689.0
+Meat Lovers,0.0055,765.88,651.0
+Double Beef Burger,0.0058,659.17,593.25
+Single Beef Burger,0.0113,335.0,586.25
+Tandoori Chicken Pizza,0.0068,498.1,523.0
+Tom Yum Soup,0.011,304.41,517.5
+Virgin Mojito/Nojito,0.0048,640.0,480.0
+Blueberry Cheese Cake,0.0071,352.73,388.0
+Seafood Marinara,0.0061,405.26,385.0
+Fettuccine Creme Lime,0.0074,327.83,377.0
+Espresso,0.0149,156.74,360.5
+Mango Shake,0.0091,256.43,359.0
+Vegetarian's Delight,0.0065,342.5,342.5
+Seafood Salad,0.0061,333.16,316.5
+Goa Lemon,0.0052,391.88,313.5
+Naga Beef Pizza,0.0032,607.0,303.5
+Classic BBQ,0.0029,618.33,278.25
+Hot Chocolate,0.0061,284.21,270.0
+Flavored Latte,0.0058,274.44,247.0
+Chicken Pasta Salad,0.0045,346.43,242.5
+Strawberry Shake,0.0055,265.88,226.0
+Apple Soda,0.0061,202.11,192.0
+Wild Berry,0.0045,267.14,187.0
+Chicken & Chips,0.0039,300.0,180.0
+Crispy Chicken Burger,0.0039,299.58,179.75
+Green Tea & Mint,0.0029,375.56,169.0
+Twinings Green Tea & Mint,0.0039,281.67,169.0
+Cheese Sandwich,0.0071,150.0,165.0
+Hot & Sour,0.0048,200.0,150.0
+Stir-fired Beef Basil,0.0029,331.67,149.25
+Cream of Chicken,0.0045,195.0,136.5
+Munchie Brownie,0.0055,146.47,124.5
+Prawn-Lime Pizza,0.0016,472.0,118.0
+Corn & Cheese Pizza,0.0016,440.0,110.0
+Doppio,0.0039,172.5,103.5
+Earl Grey,0.0045,145.71,102.0
+Mango Cheese Cake,0.0019,303.33,91.0
+Blueberry Cheesecake Shake,0.0019,300.0,90.0
+Chicken Caesar Salad,0.0013,350.0,70.0
+Ginger & Lime,0.0029,150.0,67.5
+Rice,0.0023,188.57,66.0
+Macchiato,0.0013,305.0,61.0
+Chocolate Chips Cookie,0.0036,92.73,51.0
+Greek Salad,0.0013,232.5,46.5
+Ceylon Supreme,0.001,300.0,45.0
+Twinings English Breakfast Tea,0.0013,210.0,42.0
+Poached Egg,0.0019,133.33,40.0
+Peanut Butter Cookie,0.0019,108.33,32.5
+English Breakfast Tea,0.0019,103.33,31.0
+Camomile Honey,0.001,180.0,27.0
+Twinings Earl Grey,0.0006,120.0,12.0
